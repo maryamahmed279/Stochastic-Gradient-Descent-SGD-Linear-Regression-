@@ -1,0 +1,20 @@
+Common Types of Optimizers (with Short Briefs)
+No.	Optimizer	Description
+1	Gradient Descent (GD)	The basic optimizer — updates parameters by moving in the direction of the negative gradient of the loss function. Simple but can be slow.
+2	Stochastic Gradient Descent (SGD)	Updates weights using one training example at a time instead of the whole dataset. Faster but noisier updates.
+3	Mini-Batch Gradient Descent	A mix of GD and SGD — updates using small batches of data, balancing efficiency and stability. Commonly used in deep learning.
+4	Momentum	Adds a momentum term to SGD, helping it move faster in the correct direction and avoid oscillations. Like adding "inertia" to learning.
+5	Nesterov Accelerated Gradient (NAG)	An improvement over Momentum — looks ahead to the future position of the parameters before computing the gradient, making convergence faster.
+6	Adagrad (Adaptive Gradient)	Adapts the learning rate for each parameter individually based on past gradients — good for sparse data, but learning rate can become too small.
+7	RMSProp (Root Mean Square Propagation)	Fixes Adagrad’s problem by using a moving average of squared gradients, keeping learning rates adaptive and effective.
+8	Adam (Adaptive Moment Estimation)	Combines Momentum and RMSProp — tracks both the mean and variance of gradients. Fast, stable, and the most widely used optimizer today.
+9	Adadelta	A refinement of Adagrad that limits the window of accumulated past gradients — reduces memory usage and avoids learning rate decay.
+10	AdamW (Adam with Weight Decay)	A variant of Adam that improves regularization by decoupling weight decay from the learning rate — prevents overfitting, used in modern neural networks (e.g., Transformers).
+
+🧩 In Summary
+
+Basic ones: GD, SGD, Mini-batch GD
+
+Momentum-based: Momentum, NAG
+
+Adaptive: Adagrad, RMSProp, Adadelta, Adam, AdamW
